@@ -144,7 +144,6 @@ Click **Update File**.
 >
 > The one-liner is in place and the file has been updated successfully.
 
-![Theme editor — after edit](screenshots/03-theme-editor-shell.png)
 
 Sanity-check the shell:
 
